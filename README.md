@@ -10,6 +10,21 @@
 
 **[⬇ نزّل الفيديو بالصوت والموسيقى](https://github.com/amanyelbadryy/short-video-ad/raw/main/docs/vodafone-demo.mp4)**: إعلان تجريبي غير رسمي لفودافون. المشروع مالوش علاقة بالشركة، والرسومات من عندنا ومن غير اللوجو الرسمي.
 
+### صور من الإعلان
+
+مشاهد الإعلان بالترتيب. دوس على أي صورة تكبر.
+
+<p align="center">
+<a href="docs/scenes/1.jpg"><img src="docs/scenes/1.jpg" width="23%" alt="بس اللي بنحبهم صوتهم دايمًا جنبنا"></a>
+<a href="docs/scenes/2.jpg"><img src="docs/scenes/2.jpg" width="23%" alt="مع فودافون رنّة واحدة وتبقى وسط حبايبك"></a>
+<a href="docs/scenes/3.jpg"><img src="docs/scenes/3.jpg" width="23%" alt="اتكلّم براحتك"></a>
+<a href="docs/scenes/4.jpg"><img src="docs/scenes/4.jpg" width="23%" alt="النت معاك"></a>
+<a href="docs/scenes/5.jpg"><img src="docs/scenes/5.jpg" width="23%" alt="فودافون كاش"></a>
+<a href="docs/scenes/6.jpg"><img src="docs/scenes/6.jpg" width="23%" alt="ادفع فواتيرك"></a>
+<a href="docs/scenes/7.jpg"><img src="docs/scenes/7.jpg" width="23%" alt="في أبلكيشن أنا فودافون"></a>
+<a href="docs/scenes/8.jpg"><img src="docs/scenes/8.jpg" width="23%" alt="فودافون دايمًا جنبك، نزّله دلوقتي"></a>
+</p>
+
 ## بيشتغل على إيه؟
 
 أي مساعد يقدر يفتح ملفات ويشغّل أوامر.

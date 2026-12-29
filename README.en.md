@@ -8,6 +8,21 @@ A skill for AI assistants. Say what the ad is for and get a finished vertical vi
 
 **[⬇ Download the video with voice and music](https://github.com/amanyelbadryy/short-video-ad/raw/main/docs/vodafone-demo.mp4)**: an unofficial demo ad for Vodafone, in Egyptian Arabic. This project is not connected with the company; the drawings are our own and the official logo is not used.
 
+### Pictures from the ad
+
+The scenes in order. Click a picture to enlarge it.
+
+<p align="center">
+<a href="docs/scenes/1.jpg"><img src="docs/scenes/1.jpg" width="23%" alt="Two map pins joined by a dotted line"></a>
+<a href="docs/scenes/2.jpg"><img src="docs/scenes/2.jpg" width="23%" alt="Two phones joined by a heart"></a>
+<a href="docs/scenes/3.jpg"><img src="docs/scenes/3.jpg" width="23%" alt="Calls"></a>
+<a href="docs/scenes/4.jpg"><img src="docs/scenes/4.jpg" width="23%" alt="Internet"></a>
+<a href="docs/scenes/5.jpg"><img src="docs/scenes/5.jpg" width="23%" alt="Vodafone Cash"></a>
+<a href="docs/scenes/6.jpg"><img src="docs/scenes/6.jpg" width="23%" alt="Pay your bills"></a>
+<a href="docs/scenes/7.jpg"><img src="docs/scenes/7.jpg" width="23%" alt="The app on a phone"></a>
+<a href="docs/scenes/8.jpg"><img src="docs/scenes/8.jpg" width="23%" alt="Closing scene with the download button"></a>
+</p>
+
 ## Where it works
 
 Any assistant that can open files and run commands.
