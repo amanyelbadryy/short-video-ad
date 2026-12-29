@@ -1,0 +1,10 @@
+build/
+__pycache__/
+node_modules/
+*.mp3
+*.wav
+*.mp4
+.env
+.DS_Store
+my-ads/
+!docs/*.mp4
