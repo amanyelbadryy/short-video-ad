@@ -14,7 +14,7 @@
 
 مشاهد الإعلان بالترتيب. دوس على أي صورة تكبر.
 
-<p align="center">
+<p dir="rtl" align="center">
 <a href="docs/scenes/1.jpg"><img src="docs/scenes/1.jpg" width="23%" alt="بس اللي بنحبهم صوتهم دايمًا جنبنا"></a>
 <a href="docs/scenes/2.jpg"><img src="docs/scenes/2.jpg" width="23%" alt="مع فودافون رنّة واحدة وتبقى وسط حبايبك"></a>
 <a href="docs/scenes/3.jpg"><img src="docs/scenes/3.jpg" width="23%" alt="اتكلّم براحتك"></a>
